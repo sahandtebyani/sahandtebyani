@@ -1,6 +1,6 @@
 ### Hi, I'm Sahand Tebyani 👋
 
-**AI Engineer · Agentic Systems Developer · M.Sc. MIS @ CIU**
+**AI Engineer · Agentic Systems Developer **
 
 I build agentic AI systems and client-facing platforms — combining LLMs, multi-step orchestration, and cloud infrastructure to solve real-world problems.
 
